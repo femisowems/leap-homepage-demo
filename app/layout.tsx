@@ -1,0 +1,3 @@
+import type { Metadata } from "next"; import "./globals.css"; import { Header, Footer } from "@/components/Chrome";
+export const metadata: Metadata = { title: "LEAP Homepage Concept — Everything you need to run a law firm", description: "Independent modern homepage concept reusing LEAP Canada homepage content. Not affiliated with LEAP Legal Software." };
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en-CA"><body><a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:bg-white focus:px-4 focus:py-2">Skip to content</a><Header/><main id="main">{children}</main><Footer/></body></html>}

@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap');
+@tailwind base; @tailwind components; @tailwind utilities;
+html{scroll-behavior:smooth} body{background:#FBFCFE;color:#0B1B3A;font-family:Manrope,system-ui,sans-serif}
+:focus-visible{outline:3px solid #F06E20;outline-offset:3px;border-radius:6px}
+.grid-bg{background-image:linear-gradient(rgba(17,43,101,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(17,43,101,.06) 1px,transparent 1px);background-size:44px 44px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
